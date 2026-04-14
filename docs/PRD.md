@@ -4,15 +4,15 @@
 
 ## Problem Statement
 
-Коли людина йде вулицею і в неї виникає думка — ідея, задача, нагадування — вона втрачає її перш ніж встигає записати. Відкрити застосунок, розблокувати телефон, знайти поле вводу займає 5–15 секунд і вимагає повної уваги. У цей момент думка зникає або людина вирішує "запишу пізніше" — і не записує ніколи.
+When a person is walking down the street and a thought strikes — an idea, a task, a reminder — they lose it before they can write it down. Opening an app, unlocking the phone, and finding the input field takes 5–15 seconds and requires full attention. By that moment the thought is gone, or the person decides "I'll write it down later" — and never does.
 
-Існуючі рішення (Voice Memos, Нотатки, Notion) вирішують проблему організації нотаток, але не проблему швидкості захоплення. Немає жодного продукту де від імпульсу до збереженого тексту — одна фізична дія.
+Existing solutions (Voice Memos, Notes, Notion) solve the problem of organizing notes, but not the problem of capturing them quickly. There is no product where the path from impulse to saved text is a single physical action.
 
 ---
 
 ## Solution
 
-Застосунок реєструється як target для Action Button (iPhone 15 Pro / 16) та Back Tap (iPhone 8+, iOS 14+). Користувач натискає кнопку — мікрофон активується, на Lock Screen з'являється мінімальний overlay з хвилею. Відпускає — голос конвертується в текст on-device через SFSpeechRecognizer. Push-нотифікація показує перші 30 символів як підтвердження. Нотатка збережена локально. Телефон можна не розблоковувати взагалі.
+The app registers as a target for the Action Button (iPhone 15 Pro / 16) and Back Tap (iPhone 8+, iOS 14+). The user presses the button — the microphone activates and a minimal waveform overlay appears on the Lock Screen. They release — the voice is converted to text on-device via SFSpeechRecognizer. A push notification shows the first 30 characters as confirmation. The note is saved locally. The phone never needs to be unlocked.
 
 ---
 
